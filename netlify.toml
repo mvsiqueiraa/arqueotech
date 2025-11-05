@@ -1,0 +1,33 @@
+[build]
+  base = "frontend"
+  publish = "src"
+
+[[redirects]]
+  from = "/"
+  to = "/pages/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/gallery"
+  to = "/pages/gallery.html"
+  status = 200
+
+[[redirects]]
+  from = "/identificacao"
+  to = "/pages/identificacao.html"
+  status = 200
+
+[[redirects]]
+  from = "/login"
+  to = "/pages/login.html"
+  status = 200
+
+[[redirects]]
+  from = "/cadastro"
+  to = "/pages/cadastro.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+    [headers.values]
+    Access-Control-Allow-Origin = "*"

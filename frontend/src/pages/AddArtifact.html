@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Artefato - ArqueoTech</title>
+    <link rel="icon" type="image/png" href="../../public/assets/images/favicon.png"> <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet"> <link rel="stylesheet" href="../css/styles.css"> <link rel="stylesheet" href="../css/artifact.css"> </head>
+<body>
+    <nav>
+        <div class="nav-content">
+            <div class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">ArqueoTech</a></div>
+            <ul class="nav-links">
+                <li><a href="identificacao.html">Identificação</a></li>
+                <li><a href="AddArtifact.html" id="addArtifactLink" class="active">Novo Artefato</a></li>
+                <li><a href="gallery.html">Galeria</a></li>
+                <li><a href="index.html#historia">História</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+                <li id="userSection">
+                    </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="artifact-container">
+        <h1 class="section-title">📸 Registrar Novo Artefato</h1>
+        <p class="section-desc">Contribua com a comunidade arqueológica enviando seus registros e compartilhando a localização de seus vestígios!</p>
+        <div class="upload-card">
+            <div class="upload-section">
+                <input type="file" id="photoUpload" multiple accept="image/*">
+                <div id="imagePreview" class="preview-grid"></div>
+            </div>
+            <div class="form-section">
+                <div class="form-group">
+                    <label for="description">Descrição:</label>
+                    <textarea id="description" rows="3" placeholder="Descreva aqui: localidade, o que você acha que é, condições do achado, observações gerais..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Localização:</label>
+                    <button type="button" onclick="getLocation()" class="gps-button">
+                        🛰 Obter Localização Atual
+                    </button>
+                    <div id="locationStatus" class="location-status"></div>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="isPublic"> Tornar público
+                    </label>
+                </div>
+                <button onclick="submitArtifact()" class="submit-btn">
+                    🚀 Enviar para Análise
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer> <p>Desenvolvido por mvsiqueira © 2025</p>
+    </footer>
+
+    <script src="../js/api.js" defer></script>
+    <script src="../js/auth.js" defer></script>
+    <script src="../js/artifactUpload.js"></script> </body>
+</html>

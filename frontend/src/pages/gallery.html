@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Artefatos - ArqueoTech</title>
+    <link rel="icon" type="image/png" href="../../public/assets/images/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css"> <link rel="stylesheet" href="../css/artifact.css"> <style>
+        /* Estilos adicionais específicos para a galeria podem ir aqui ou em artifact.css */
+        body {
+            background: linear-gradient(rgba(111, 72, 39, 0.85), rgba(111, 72, 39, 0.85)),
+                        url('../../public/assets/images/background.jpg') no-repeat center center;
+            background-size: cover;
+            background-attachment: fixed;
+            color: var(--text-light);
+        }
+        .gallery-page-container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 2rem 1rem;
+            min-height: calc(100vh - 60px - 4rem); /* Altura da navbar e padding do footer */
+        }
+        .gallery-page-container h1 {
+            font-size: 2.5rem;
+            color: var(--text-light);
+            text-align: center;
+            margin-bottom: 2rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+        .artifact-card {
+            background: var(--glass-bg, rgba(255,255,255,0.1));
+            border-radius: 15px;
+            padding: 1rem;
+            box-shadow: 0 4px 15px var(--glass-shadow, rgba(0,0,0,0.12));
+            backdrop-filter: blur(5px);
+            border: 1px solid var(--glass-border, rgba(255,255,255,0.18));
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            color: var(--text-light);
+            position: relative;
+            overflow: hidden;
+        }
+        .artifact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+        .artifact-img-container {
+            width: 100%;
+            height: 280px;
+            margin-bottom: 1rem;
+            border-radius: 10px;
+            overflow: hidden;
+            background-color: rgba(0,0,0,0.1);
+        }
+        .artifact-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .artifact-desc {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 0.75rem;
+            text-align: center;
+            font-weight: 600;
+            padding: 0 1rem;
+        }
+        .artifact-meta {
+            font-size: 0.9rem;
+            color: #e0e0e0;
+            margin-bottom: 0.4rem;
+            text-align: center;
+            padding: 0.5rem;
+            background: rgba(0,0,0,0.4);
+            border-radius: 8px;
+            width: calc(100% - 2rem);
+            margin: 0.5rem 1rem;
+        }
+        .artifact-date {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--accent-color);
+            padding: 0.3rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .loading-message, .empty-message, .error-message {
+            text-align: center;
+            font-size: 1.2rem;
+            padding: 2rem;
+            color: var(--text-light);
+        }
+
+        /* Responsividade para a galeria */
+        @media (max-width: 600px) {
+            .gallery-grid {
+                grid-template-columns: 1fr; /* Uma coluna em telas pequenas */
+            }
+            .gallery-page-container h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-content">
+            <div class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">ArqueoTech</a></div>
+            <ul class="nav-links">
+                <li><a href="identificacao.html">Identificação</a></li>
+                <li><a href="AddArtifact.html" id="addArtifactLink">Novo Artefato</a></li>
+                <li><a href="gallery.html" class="active">Galeria</a></li>
+                <li><a href="index.html#historia">História</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+                <li id="userSection">
+                    </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="gallery-page-container">
+        <h1>🌎 Galeria Pública de Artefatos</h1>
+        <div id="gallery" class="gallery-grid">
+            <!-- Card 1 -->
+            <div class="artifact-card">
+                <div class="artifact-date">03/11/2025</div>
+                <div class="artifact-img-container">
+                    <img src="../../public/assets/images/VASO DE CARIATIDES - SITE.jpg" alt="Vaso de Cariátides" class="artifact-img">
+                </div>
+                <h3 class="artifact-desc">Vaso de Cariátides</h3>
+                <p class="artifact-meta">Encontrado na região de Santarém-PA. Peça em excelente estado de conservação, apresentando características típicas da cerâmica Tapajônica.</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="artifact-card">
+                <div class="artifact-date">02/11/2025</div>
+                <div class="artifact-img-container">
+                    <img src="../../public/assets/images/VASO DE GARGALO - SITE.jpg" alt="Vaso de Gargalo" class="artifact-img">
+                </div>
+                <h3 class="artifact-desc">Vaso de Gargalo</h3>
+                <p class="artifact-meta">Exemplar raro de vaso de gargalo com detalhes decorativos únicos. Localizado durante escavações arqueológicas.</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="artifact-card">
+                <div class="artifact-date">01/11/2025</div>
+                <div class="artifact-img-container">
+                    <img src="../../public/assets/images/VASO DE CARIATIDES - SITE 2.jpg" alt="Vaso de Cariátides" class="artifact-img">
+                </div>
+                <h3 class="artifact-desc">Vaso de Cariátides com Ornamentos</h3>
+                <p class="artifact-meta">Peça com ornamentação elaborada, demonstrando a sofisticação da cultura Tapajônica na confecção de cerâmicas.</p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="artifact-card">
+                <div class="artifact-date">31/10/2025</div>
+                <div class="artifact-img-container">
+                    <img src="../../public/assets/images/VASO DE GARGALO - SITE 2.jpg" alt="Vaso de Gargalo" class="artifact-img">
+                </div>
+                <h3 class="artifact-desc">Vaso de Gargalo Decorado</h3>
+                <p class="artifact-meta">Vaso com padrões geométricos característicos, representando aspectos da cosmologia Tapajônica.</p>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="artifact-card">
+                <div class="artifact-date">30/10/2025</div>
+                <div class="artifact-img-container">
+                    <img src="../../public/assets/images/VASO DE CARIATIDES - SITE.jpg" alt="Vaso de Cariátides" class="artifact-img">
+                </div>
+                <h3 class="artifact-desc">Vaso Cerimonial</h3>
+                <p class="artifact-meta">Possível vaso cerimonial com elementos decorativos que sugerem uso em rituais importantes.</p>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="artifact-card">
+                <div class="artifact-date">29/10/2025</div>
+                <div class="artifact-img-container">
+                    <img src="../../public/assets/images/VASO DE GARGALO - SITE.jpg" alt="Vaso de Gargalo" class="artifact-img">
+                </div>
+                <h3 class="artifact-desc">Vaso de Gargalo com Detalhes</h3>
+                <p class="artifact-meta">Exemplar bem preservado apresentando técnicas refinadas de modelagem e acabamento característicos do período.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por mvsiqueira © 2025</p>
+    </footer>
+
+    <script src="../js/auth.js" defer></script>
+</body>
+</html>

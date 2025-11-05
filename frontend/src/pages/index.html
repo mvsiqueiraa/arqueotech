@@ -1,0 +1,197 @@
+<!-- 
+Init: 22/12/24
+Update: 26/02/25 
+Objective: Create the main page of the application 
+-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="icon" type="image/png" href="../../public/assets/images/favicon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArqueoTech - Uma Conexão de Saberes</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="nav-content">
+            <div class="logo">ArqueoTech</div>
+            <ul class="nav-links">
+                <li><a href="identificacao.html">Identificação</a></li>
+                <li><a href="AddArtifact.html" id="addArtifactLink"> Novo Artefato</a></li>
+                <li><a href="gallery.html">Galeria</a></li>
+                <li><a href="#historia">História</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li id="userSection">
+                    </li>
+            </ul>
+        </div>
+    </nav>
+    
+<section class="about-platform">
+    <div class="about-container">
+        <h1 class="about-title">ArqueoTech: Uma Conexão de Saberes</h1>
+        <p class="about-desc">
+            O <strong>ArqueoTech</strong> tratasse de uma plataforma colaborativa que utiliza inteligência artificial para identificar vasos e demais vestígios arqueológicos a partir de registros fotográficos, além de permitir que usuários registrem esses vestígios com localização geográfica.<br><br>
+            Seja você pesquisador, estudante, museu, instituição de guarda ou membro da sociedade civil, contribua conosco para o mapeamento do patrimônio arqueológico! Poste fotos de vestígios encontrados, compartilhe a localização e ajude a construir uma rede de conhecimento aberta e segura.<br><br>
+            <span class="about-highlight">Nossa missão é informatizar a arqueologia, conectando tecnologia, ciência e sociedade para proteger e valorizar nossa história.</span>
+        </p>
+        <ul class="about-features">
+            <li>🔎 Identificação automática de cerâmicas e fragmentos via IA</li>
+            <li>📸 Upload de fotos com geolocalização dos achados</li>
+            <li>👤 Perfis para público geral, pesquisadores e museus</li>
+            <li>🗺️ Visualização de achados em mapa interativo</li>
+            <li>🔒 Compartilhamento público ou privado conforme o perfil</li>
+        </ul>
+    </div>
+</section>
+
+<section id="historia">
+    <div class="historia-content">
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slides">
+                    <div class="slide">
+                        <img src="../../public/assets/images/VASO DE CARIATIDES - SITE.jpg" alt="Cerâmica Tapajônica - Vaso de Cariátides">
+                        <div class="slide-caption">
+                            <span class="caption-number">01</span>
+                            <p>Vaso de Cariátides</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="../../public/assets/images/VASO DE GARGALO - SITE 2.jpg" alt="Cerâmica Tapajônica - Vaso de Gargalo">
+                        <div class="slide-caption">
+                            <span class="caption-number">02</span>
+                            <p>Vaso de Gargalo</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="../../public/assets/images/VASO DE GARGALO - SITE.jpg" alt="Cerâmica Tapajônica - Vaso de Gargalo">
+                        <div class="slide-caption">
+                            <span class="caption-number">03</span>
+                            <p>Vaso de Gargalo</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="../../public/assets/images/VASO DE CARIATIDES - SITE 2.jpg" alt="Cerâmica Tapajônica - Vaso de Cariátides">
+                        <div class="slide-caption">
+                            <span class="caption-number">04</span>
+                            <p>Vaso de Cariátides</p>
+                        </div>
+                    </div>   
+                </div>
+                <div class="slider-nav">
+                    <button class="prev" aria-label="Slide anterior">←</button>
+                    <div class="slider-dots">
+                        </div>
+                    <button class="next" aria-label="Próximo slide">→</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="historia-texto">
+            <span class="section-tag">História</span>
+            <h2 class="title-large">A Arte dos<br>Tapajó</h2>
+            <div class="text-columns">
+                <p class="text-highlight">Os Tapajó são responsáveis por desenvolveram uma das mais sofisticadas culturas cerâmicas da região Amazônica pré contato europeu, tendo registros de povos ocupando a região com datações milenares.</p>
+                <div class="text-content">
+                    <p>A influência cultural desse povo se estendia por uma vasta área da região conhecida como baixo Amazonas, alcançando regiões distantes através de complexas redes de relações sociais.</p>
+                    <p>O epicentro dessas ocupações no século XVI estava localizado na região onde hoje está localizada a cidade de Santarém-PA, congregando inúmeras aldeias sob sua influência. A cultura Santarém aflorou e alcançou seu momento de maior força no período Tapajônico, sendo responsáveis por deixarem grandes contribuições para a arqueologia amazônica.</p>
+                    <p>Sua arte cerâmica é reconhecida por suas peças muito bem elaboradas, contado em suas confecções com a presença de decorações apresentando muito detalhes e simbolismo locais, especialmente nos famosos vasos de gargalo e de cariátides que foram peças que obtiveram um maior destaque na história local, presentes até hoje em espaços públicos pela cidade de Santarém. Estes vasos apresentam formas de fazer cerâmico muito complexos, apresentando também uma ligação cultural muito forte com a região.</p>
+                    <p>Seus vestígios (materiais e imateriais) são importantes, pois nos mostram a resistência cultural e também a transmissão de saberes que ocorre e resiste durante um longo período de tempo, fazendo uma ligação importantíssima do passado com o presente.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="contato">
+        <div class="contato-content">
+            <div class="info-contato">
+                <h2>Entre em Contato</h2>
+
+                <!-- Perfis: Foto + mini sobre -->
+                <div class="profiles">
+                    <div class="profile">
+                        <!-- Substitua o arquivo abaixo por sua foto nomeada como IMAGEM-MVSIQUEIRA.jpg dentro de public/assets/images -->
+                        <img class="profile-pic" src="../../public/assets/images/mvsiqueira.png" alt="Marcos Siqueira" onerror="this.onerror=null;this.src='../../public/assets/images/background.png';">
+                        <h4>Marcos Siqueira</h4>
+                        <p class="mini-sobre">Programador. Interesse em arqueologia digital e aplicação de IA para identificação de artefatos.</p>
+                        <a class="contact-btn" href="mailto:mvsiqueria@gmail.com">Enviar e-mail</a>
+                    </div>
+
+                    <div class="profile">
+                        <img class="profile-pic" src="../../public/assets/images/IMAGEM-DIEGO.jpg" alt="Diego Bernado" onerror="this.onerror=null;this.src='../../public/assets/images/background.png';">
+                        <h4>Diego Bernando</h4>
+                        <p class="mini-sobre"> Arqueologo / Pesquisador. Atua em campo e no tratamento de dados para registros arqueológicos.</p>
+                        <a class="contact-btn" href="mailto:diego0908.ds@gmail.com">Enviar e-mail</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="localizacao">
+                <h2>Nossa Localização</h2>
+                <div class="mapa">
+                    <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d991.4672701228146!2d-54.74214142419566!3d-2.4183749!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9288f84ad0c97629%3A0xc4f6832c95c8cf6f!2sLaborat%C3%B3rio%20de%20Arqueologia%20Curt%20Nimuendaj%C3%BA%20II!5e0!3m2!1spt-BR!2sbr!4v1706669232479!5m2!1spt-BR!2sbr"
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <footer>
+        <p>Desenvolvido por mvsiqueira © 2025</p>
+    </footer>
+
+    <script src="../js/api.js" defer></script>
+    <script src="../js/auth.js" defer></script>
+    <script src="../js/slider.js"></script>
+    <script>
+        // Script de autenticação para os botões da IA nesta página
+        document.addEventListener('DOMContentLoaded', () => {
+            // A lógica de exibição/ocultação do link "Novo Artefato" foi movida para auth.js
+            // A lógica de redirecionamento para botões de IA não existe mais nesta página
+            // pois a seção de treinamento foi movida para identificacao.html
+        });
+
+        // Script para esconder/mostrar navbar ao rolar (com debounce)
+        let lastScrollY = window.scrollY;
+        let isMouseOverNav = false;
+        let timeout;
+
+        document.querySelector('nav').addEventListener('mouseover', () => {
+            isMouseOverNav = true;
+            document.querySelector('nav').classList.remove('nav-hidden');
+        });
+
+        document.querySelector('nav').addEventListener('mouseout', () => {
+            isMouseOverNav = false;
+        });
+
+        window.addEventListener('scroll', () => {
+            clearTimeout(timeout);
+            timeout = setTimeout(() => {
+                if (!isMouseOverNav) {
+                    if (window.scrollY > lastScrollY) {
+                        document.querySelector('nav').classList.add('nav-hidden');
+                    } else {
+                        document.querySelector('nav').classList.remove('nav-hidden');
+                    }
+                }
+                lastScrollY = window.scrollY;
+            }, 100);
+        });
+    </script>
+</body>
+</html>
